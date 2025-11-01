@@ -234,3 +234,6 @@ Look for `X-Proxy-Cache: MISS` (first) and `HIT` (subsequent requests).
 
 This setup is perfect for **local learning and testing API Gateway concepts** before deploying to production.
 
+### 👨‍💻 Author
+
+Created with ❤️ by **Govind Garge**
